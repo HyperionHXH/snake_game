@@ -1,0 +1,777 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<tables>
+    <table id="compile_source_files" title="Design Files Read" column_number="2">
+        <column_headers>
+            <data>File Name</data>
+            <data>File Type</data>
+        </column_headers>
+        <row>
+            <data>E:/snake_game2/snake_game2/src/Generic_Counter.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/src/Master_state_machine.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/src/Navigation_state_machine.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/src/random_num_gen.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/src/score_counter.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/src/Snake_control.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/src/snake_wrapper.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/src/HDMI_module.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/source/dvi_encoder.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/source/encode.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/source/serdes_4b_10to1.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/source/snake_display.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.idf</data>
+            <data>IP</data>
+        </row>
+    </table>
+    <table id="compile_runtime" title="Compile Runtime &amp; Memory" column_number="7">
+        <column_headers>
+            <data>Cpu Time</data>
+            <data>Process Cpu Time</data>
+            <data>Real Time</data>
+            <data>Peak Memory (MB)</data>
+            <data>Operation System</data>
+            <data>CPU</data>
+            <data>RAM(GB)</data>
+        </column_headers>
+        <row>
+            <data>0h:0m:0s</data>
+            <data>0h:0m:0s</data>
+            <data>0h:0m:7s</data>
+            <data>193</data>
+            <data>WINDOWS 10 x86_64</data>
+            <data>13th Gen Intel(R) Core(TM) i5-13600KF</data>
+            <data>32</data>
+        </row>
+    </table>
+    <table id="compile_messages" title="Compile Messages" column_number="1">
+        <column_headers/>
+        <row>
+            <data message="4">Enable Verilog2k features and keywords</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/src/Generic_Counter.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Analyzing module Generic_counter (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/src/Master_state_machine.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/src/Master_state_machine.v(line number: 23)] Analyzing module Master_state_machine (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/src/Navigation_state_machine.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/src/Navigation_state_machine.v(line number: 23)] Analyzing module Navigation_state_machine (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/src/Navigation_state_machine.v(line number: 124)] Analyzing module random_num_gen (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/src/score_counter.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/src/score_counter.v(line number: 20)] Analyzing module Score_counter (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/src/Snake_control.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/src/Snake_control.v(line number: 3)] Analyzing module Snake_control (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/src/snake_wrapper.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 3)] Analyzing module snake_wrapper (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/src/HDMI_module.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/src/HDMI_module.v(line number: 24)] Analyzing module HDMI_module (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/source/dvi_encoder.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/source/dvi_encoder.v(line number: 2)] Analyzing module dvi_encoder (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/source/encode.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/source/encode.v(line number: 3)] Analyzing module encode (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/source/serdes_4b_10to1.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 3)] Analyzing module serdes_4b_10to1 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/source/snake_display.v</data>
+        </row>
+        <row>
+            <data message="4">Found Verilog include file E:/snake_game2/snake_game2/source/video_define.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/source/snake_display.v(line number: 2)] Analyzing module snake_display (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 18)] Analyzing module video_pll (library work)</data>
+        </row>
+        <row>
+            <data message="4">Module &quot;snake_wrapper&quot; is set as top module.</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 3)] Elaborating module snake_wrapper</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 54)] Elaborating instance sys_clkbufg</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 59)] Elaborating instance video_clk5xbufg</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 64)] Elaborating instance video_clkbufg</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 70)] Elaborating instance HDMI</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/HDMI_module.v(line number: 24)] Elaborating module HDMI_module</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/HDMI} parameter value:
+    VertTimeToPulseWidthEnd = 10'b0000000010
+    VertTimeToBackPorchEnd = 10'b0000011111
+    VertTimeToDisplayTimeEnd = 10'b0111111111
+    VertTimeToFrontPorchEnd = 10'b1000001001
+    HorzTimeToPulseWidthEnd = 10'b0001100000
+    HorzTimeToBackPorchEnd = 10'b0010010000
+    HorzTimeToDisplayTimeEnd = 10'b1100010000
+    HorzTimeToFrontPorchEnd = 10'b1100100000</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/HDMI_module.v(line number: 60)] Elaborating instance FreqCounter</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/HDMI/FreqCounter} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000000010
+    COUNTER_MAX = 32'b00000000000000000000000000000001</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/HDMI_module.v(line number: 72)] Elaborating instance HorizCounter</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/HDMI/HorizCounter} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000001010
+    COUNTER_MAX = 32'b00000000000000000000001100011111</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/HDMI_module.v(line number: 85)] Elaborating instance VerticalCounter</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/HDMI/VerticalCounter} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000001010
+    COUNTER_MAX = 32'b00000000000000000000001000001000</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 83)] Elaborating instance snake_display_inst</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/source/snake_display.v(line number: 2)] Elaborating module snake_display</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 98)] Elaborating instance video_pll_m0</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 18)] Elaborating module video_pll</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 230)] Elaborating instance u_pll_e3</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 119)] Net clkfb in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 122)] Net pfden in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 123)] Net clkout0_gate in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 124)] Net clkout0_2pad_gate in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 125)] Net clkout1_gate in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 126)] Net clkout2_gate in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 127)] Net clkout3_gate in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 128)] Net clkout4_gate in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 129)] Net clkout5_gate in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 130)] Net dyn_idiv in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 131)] Net dyn_odiv0 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 132)] Net dyn_odiv1 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 133)] Net dyn_odiv2 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 134)] Net dyn_odiv3 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 135)] Net dyn_odiv4 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 136)] Net dyn_fdiv in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 137)] Net dyn_duty0 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 138)] Net dyn_duty1 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 139)] Net dyn_duty2 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 140)] Net dyn_duty3 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2021: [E:/snake_game2/snake_game2/ipcore/video_pll/video_pll.v(line number: 141)] Net dyn_duty4 in video_pll(original module video_pll) does not have a driver, tie it to 0</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 107)] Elaborating instance Master</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Master_state_machine.v(line number: 23)] Elaborating module Master_state_machine</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Master} parameter value:
+    START = 2'b00
+    PLAY = 2'b01
+    WINNER = 2'b10
+    LOSER = 2'b11</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2010: [E:/snake_game2/snake_game2/src/Master_state_machine.v(line number: 45)] Ignore initial statements except memory $readmemh/$readmemb initialization statements</data>
+        </row>
+        <row>
+            <data message="5">[E:/snake_game2/snake_game2/src/Master_state_machine.v(line number: 46)] Lvalue in procedural assign is not memory, ignore it.</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 122)] Elaborating instance Navigation</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Navigation_state_machine.v(line number: 23)] Elaborating module Navigation_state_machine</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Navigation} parameter value:
+    UP = 2'b00
+    LEFT = 2'b01
+    RIGHT = 2'b10
+    DOWN = 2'b11</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 133)] Elaborating instance Target</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Navigation_state_machine.v(line number: 124)] Elaborating module random_num_gen</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/Navigation_state_machine.v(line number: 195)] Elaborating instance RandomCounter</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Target/RandomCounter} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000010100
+    COUNTER_MAX = 32'b00000000000001111111111111111111</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 142)] Elaborating instance Score</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/score_counter.v(line number: 20)] Elaborating module Score_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Score} parameter value:
+    timer = 32'b00000000000000000000000000000110</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/score_counter.v(line number: 104)] Elaborating instance HalfCounter</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Score/HalfCounter} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000000010
+    COUNTER_MAX = 32'b00000000000000000000000000000001</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/score_counter.v(line number: 118)] Elaborating instance SecDecimal</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Score/SecDecimal} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000000100
+    COUNTER_MAX = 32'b00000000000000000000000000001001</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/score_counter.v(line number: 132)] Elaborating instance FirstDecimal</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Score/FirstDecimal} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000000100
+    COUNTER_MAX = 32'b00000000000000000000000000000001</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/score_counter.v(line number: 165)] Elaborating instance OneSecond</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Score/OneSecond} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000011100
+    COUNTER_MAX = 32'b00000010111110101111000001111111</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/score_counter.v(line number: 177)] Elaborating instance Seconds</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Score/Seconds} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000000100
+    COUNTER_MAX = 32'b00000000000000000000000000001001</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/score_counter.v(line number: 190)] Elaborating instance DecSeconds</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Score/DecSeconds} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000000100
+    COUNTER_MAX = 32'b00000000000000000000000000001001</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 154)] Elaborating instance Control</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Snake_control.v(line number: 3)] Elaborating module Snake_control</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Control} parameter value:
+    SnakeLength = 32'b00000000000000000000000000010100
+    SmallSnake = 32'b00000000000000000000000000000010
+    MaxX = 32'b00000000000000000000000010011111
+    MaxY = 32'b00000000000000000000000001110111
+    RED = 12'b111100000000
+    BLUE = 12'b000000001111
+    YELLOW = 12'b111111110000
+    GREEN = 12'b000011110000
+    BLACK = 12'b000000000000</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2010: [E:/snake_game2/snake_game2/src/Snake_control.v(line number: 46)] Ignore initial statements except memory $readmemh/$readmemb initialization statements</data>
+        </row>
+        <row>
+            <data message="5">[E:/snake_game2/snake_game2/src/Snake_control.v(line number: 47)] Lvalue in procedural assign is not memory, ignore it.</data>
+        </row>
+        <row>
+            <data message="5">[E:/snake_game2/snake_game2/src/Snake_control.v(line number: 48)] Lvalue in procedural assign is not memory, ignore it.</data>
+        </row>
+        <row>
+            <data message="5">[E:/snake_game2/snake_game2/src/Snake_control.v(line number: 49)] Lvalue in procedural assign is not memory, ignore it.</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/Snake_control.v(line number: 56)] Elaborating instance FreqCounter</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Control/FreqCounter} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000010111
+    COUNTER_MAX = 32'b00000000000111101000010001111111</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/Snake_control.v(line number: 67)] Elaborating instance ColourFreqCounter</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Control/ColourFreqCounter} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000010111
+    COUNTER_MAX = 32'b00000000000101101110001101011111</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/Snake_control.v(line number: 78)] Elaborating instance ColCounter</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/src/Generic_Counter.v(line number: 23)] Elaborating module Generic_counter</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/Control/ColCounter} parameter value:
+    COUNTER_WIDTH = 32'b00000000000000000000000000001100
+    COUNTER_MAX = 32'b00000000000000000000111111111110</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/src/snake_wrapper.v(line number: 173)] Elaborating instance dvi_encoder_m0</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/source/dvi_encoder.v(line number: 2)] Elaborating module dvi_encoder</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/dvi_encoder.v(line number: 23)] Elaborating instance encb</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/source/encode.v(line number: 3)] Elaborating module encode</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/dvi_encoder_m0/encb} parameter value:
+    CTRLTOKEN0 = 10'b1101010100
+    CTRLTOKEN1 = 10'b0010101011
+    CTRLTOKEN2 = 10'b0101010100
+    CTRLTOKEN3 = 10'b1010101011</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/dvi_encoder.v(line number: 32)] Elaborating instance encr</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/source/encode.v(line number: 3)] Elaborating module encode</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/dvi_encoder_m0/encr} parameter value:
+    CTRLTOKEN0 = 10'b1101010100
+    CTRLTOKEN1 = 10'b0010101011
+    CTRLTOKEN2 = 10'b0101010100
+    CTRLTOKEN3 = 10'b1010101011</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/dvi_encoder.v(line number: 41)] Elaborating instance encg</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/source/encode.v(line number: 3)] Elaborating module encode</data>
+        </row>
+        <row>
+            <data message="4">Module instance {snake_wrapper/dvi_encoder_m0/encg} parameter value:
+    CTRLTOKEN0 = 10'b1101010100
+    CTRLTOKEN1 = 10'b0010101011
+    CTRLTOKEN2 = 10'b0101010100
+    CTRLTOKEN3 = 10'b1010101011</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/dvi_encoder.v(line number: 50)] Elaborating instance serdes_4b_10to1_m0</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 3)] Elaborating module serdes_4b_10to1</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 84)] Elaborating instance gtp_ogddr0</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 94)] Elaborating instance gtp_outbuft0</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 123)] Elaborating instance gtp_ogddr1</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 133)] Elaborating instance gtp_outbuft1</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 177)] Elaborating instance gtp_ogddr2</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 187)] Elaborating instance gtp_outbuft2</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 201)] Elaborating instance gtp_ogddr3</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 211)] Elaborating instance gtp_outbuft3</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 288)] Elaborating instance gtp_ogddr4</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 298)] Elaborating instance gtp_outbuft4</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 311)] Elaborating instance gtp_ogddr5</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 321)] Elaborating instance gtp_outbuft5</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 335)] Elaborating instance gtp_ogddr6</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 345)] Elaborating instance gtp_outbuft6</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 359)] Elaborating instance gtp_ogddr7</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [E:/snake_game2/snake_game2/source/serdes_4b_10to1.v(line number: 369)] Elaborating instance gtp_outbuft7</data>
+        </row>
+        <row>
+            <data message="4">FSM Curr_state_fsm[1:0] inferred.</data>
+        </row>
+        <row>
+            <data message="4">FSM Curr_state_fsm[1:0] inferred.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N389 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N969 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N980 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N991 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N1002 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N1025 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N1047 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N1069 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N1091 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on N1113 (bmsWIDEMUX).</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+    </table>
+    <general_container id="compile_settings">
+        <table_container>
+            <table id="compile_settings" title="Compile Settings" column_number="2">
+                <column_headers>
+                    <data>Name</data>
+                    <data>Value</data>
+                </column_headers>
+                <row>
+                    <data>Part</data>
+                    <data>PGL12G-6FBG256</data>
+                </row>
+                <row>
+                    <data>Top Module</data>
+                    <data>snake_wrapper</data>
+                </row>
+            </table>
+        </table_container>
+        <general_container align="3">
+            <table_container>
+                <data>Verilog</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>SystemVerilog</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Allow Duplicate Modules</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Multiple File Compilation Unit</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Include Path Order: 
+ (Relative to Verilog File)</data>
+                        <data>E:/snake_game2/snake_game2	</data>
+                    </row>
+                    <row>
+                        <data>Parameters/Generics</data>
+                        <data></data>
+                    </row>
+                    <row>
+                        <data>Compiler Directives</data>
+                        <data></data>
+                    </row>
+                    <row>
+                        <data>Loop Limit</data>
+                        <data>2000</data>
+                    </row>
+                </table>
+            </table_container>
+            <table_container>
+                <data>Options</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>FSM Compiler</data>
+                        <data>auto</data>
+                    </row>
+                </table>
+            </table_container>
+        </general_container>
+    </general_container>
+</tables>

@@ -1,0 +1,1 @@
+Verilog-4146: [E:/snake_game2/snake_game2/src/random_num_gen.v(line number: 22)] Duplicate module name random_num_gen is not allowed. Enable Allow Duplicate Modules first.
